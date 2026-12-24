@@ -360,7 +360,7 @@ nav { align-items: center; }
   .paper iframe { height: 68vh; }
 }
 @media (max-width: 560px) {
-  nav { gap: 14px; font-size: .85rem; }
+  nav { gap: min(14px, 2vw); font-size: min(.85rem, 3.4vw); }
   .logo span { display: none; }
   .hero { padding: 52px 0 48px; }
   .task-in { padding: 2px 4px 18px 4px; }
