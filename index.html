@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EGEready — подготовка к ЕГЭ и ОГЭ</title>
+  <meta name="description" content="Теория по заданиям, тренажёры и варианты с автопроверкой для подготовки к ЕГЭ и ОГЭ.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2316171a'/%3E%3Cpath d='M9 16.5l4.6 4.6L23 11.5' fill='none' stroke='%2363c796' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts/onest.css">
+  <script>try { var t = localStorage.getItem("egeready:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <a class="logo" href="#/" aria-label="EGEready — на главную">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+        <span>ege<b>ready</b></span>
+      </a>
+      <nav>
+        <a href="#/theory" data-nav="/ege /trainer /math/theory /oge/rus/theory /oge/math/theory /eng/theory /oge/eng/theory">Теория</a>
+        <a href="#/tasks" data-nav="/task /math/task /oge/rus/task /oge/math/task /eng/task /oge/eng/task">Задания</a>
+        <a href="#/variants" data-nav="/variant /full /math/full /oge/rus/full /oge/math/full /eng/full /oge/eng/full">Варианты</a>
+        <a href="#/stats">Статистика</a>
+        <button class="theme" id="theme" type="button" aria-label="Переключить светлую и тёмную тему" title="Светлая / тёмная тема">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="foot">
+    <span>EGEready</span>
+    <span>Структуру экзамена и критерии сверяйте с актуальной демоверсией ФИПИ.</span>
+  </footer>
+
+  <script>
+    document.getElementById("theme").onclick = function () {
+      var root = document.documentElement;
+      var dark = root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+      root.dataset.theme = dark ? "light" : "dark";
+      try { localStorage.setItem("egeready:theme", root.dataset.theme); } catch (e) {}
+    };
+  </script>
+  <script src="content.js"></script>
+  <script src="content-oge.js"></script>
+  <script src="content-eng.js"></script>
+  <script>window.BANK = [];</script>
+  <script src="bank/v01.js"></script>
+  <script src="bank/v02.js"></script>
+  <script src="bank/v03.js"></script>
+  <script src="bank/v04.js"></script>
+  <script src="bank/v05.js"></script>
+  <script src="bank/v06.js"></script>
+  <script src="bank/v07.js"></script>
+  <script src="bank/v08.js"></script>
+  <script src="bank/v09.js"></script>
+  <script src="bank/v10.js"></script>
+  <script src="bank/v11.js"></script>
+  <script src="bank/v12.js"></script>
+  <script src="bank/v13.js"></script>
+  <script src="bank/v14.js"></script>
+  <script src="bank/v15.js"></script>
+  <script src="bank/v16.js"></script>
+  <script src="bank/v17.js"></script>
+  <script src="bank/v18.js"></script>
+  <script src="bank/v19.js"></script>
+  <script src="bank/v20.js"></script>
+  <script src="bank/gen.js"></script>
+  <script src="mbank.js"></script>
+  <script src="ombank.js"></script>
+  <script src="bank/eng.js"></script>
+  <script src="bank/more.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
